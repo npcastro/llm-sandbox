@@ -1,0 +1,11 @@
+# Anthropic
+api.anthropic.com
+auth.anthropic.com
+
+# RubyGems
+index.rubygems.org
+rubygems.org
+
+# GitHub (git SSH operations)
+github.com
+ssh.github.com
